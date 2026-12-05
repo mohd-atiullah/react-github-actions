@@ -27,3 +27,9 @@ jobs:
       # Step 4: Build React project
       - name: Make React Build
         run: npm run build
+      - name: Create Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: react-build
+          path: dist/
+          retention-days: 7
