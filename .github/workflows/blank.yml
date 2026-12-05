@@ -88,7 +88,7 @@ jobs:
       - name: "install vercel"
         run: npm install --gloabl vercel
 
-      - name: deployment vercel
-        run:  vercel --prod --yes --token="${{secrets.Verser_Token}}
+      - name: Deployment Vercel
+        run: vercel --prod --yes --token="${{ secrets.VERCEL_TOKEN }}"
 
       
