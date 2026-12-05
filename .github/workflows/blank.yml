@@ -85,8 +85,9 @@ jobs:
       # Step 1: Checkout repository
       - name: Checkout
         uses: actions/checkout@v4
-      - name: "install vercel"
-        run: npm install --gloabl vercel
+
+      - name: Install Vercel CLI
+        run: npm install --global vercel
 
       - name: Deployment Vercel
         run: vercel --prod --yes --token="${{ secrets.Verser_Token }}"
