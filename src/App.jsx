@@ -10,6 +10,7 @@ function App() {
   return (
     <>
       <h2>Code Step By Step</h2>
+      <h2>React git</h2>
     </>
   )
 }
