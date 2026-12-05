@@ -76,3 +76,19 @@ jobs:
           name: react-build
           path: dist/
           retention-days: 7
+
+  deploy-job:
+    needs: [lint-job,test-job,build-job]
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Checkout repository
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: "install vercel"
+        run: npm install --gloabl vercel
+
+      - name: deployment vercel
+        run:  vercel --prod --yes --token="${{secrets.Verser_Token}}
+
+      
